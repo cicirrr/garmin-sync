@@ -1,38 +1,38 @@
 {
-  "updateAt": "2026-11-29 11:09",
-  "tsb": 38.8,
-  "ctl": 80.7,
-  "atl": 37.6,
+  "updateAt": "2026-11-30 11:38",
+  "tsb": 10.1,
+  "ctl": 85.2,
+  "atl": 66.1,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
-    "activityId": 25210902275,
-    "activityName": "Hangzhou Running",
-    "title": "Hangzhou Running",
-    "startTimeLocal": "2026-11-27 06:01:53",
-    "distanceKm": 9.99,
-    "elevationGain": 13,
-    "durationSec": 3548.388916015625,
-    "avgPace": "5'55\"",
-    "avgHR": 129,
-    "cadence": 180,
-    "groundContactTime": 267,
-    "isTrail": false,
-    "vam": 0,
+    "activityId": 25231108654,
+    "activityName": "Trail Running",
+    "title": "Trail Running",
+    "startTimeLocal": "2026-11-29 07:01:02",
+    "distanceKm": 32.34,
+    "elevationGain": 1248,
+    "durationSec": 15433.193359375,
+    "avgPace": "7'57\"",
+    "avgHR": 141,
+    "cadence": 146,
+    "groundContactTime": 306,
+    "isTrail": true,
+    "vam": 291,
     "isRun": true,
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-11-29",
-    "sleepHours": 6.8,
-    "deepStr": "2h 4m",
-    "remStr": "1h 33m",
-    "lightStr": "3h 11m",
-    "bbChange": "+62",
-    "restingHR": 44,
+    "date": "2026-11-30",
+    "sleepHours": 7.8,
+    "deepStr": "1h 35m",
+    "remStr": "1h 29m",
+    "lightStr": "4h 45m",
+    "bbChange": "+68",
+    "restingHR": 46,
     "avgSleepHR": 51,
-    "hrvLastNight": 63.0,
-    "hrvWeeklyAvg": 59,
+    "hrvLastNight": 61.0,
+    "hrvWeeklyAvg": 61,
     "hrvStatus": "Balanced"
   },
   "prescription": {
@@ -40,29 +40,29 @@
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 10.0,
-    "elevationM": 13,
-    "durationSec": 3548.388916015625,
-    "durationStr": "59m",
-    "count": 1,
-    "roadKm": 10.0,
+    "distanceKm": 0.0,
+    "elevationM": 0,
+    "durationSec": 0,
+    "durationStr": "0h 0m",
+    "count": 0,
+    "roadKm": 0.0,
     "trailKm": 0.0
   },
   "monthStats": {
-    "distanceKm": 276.8,
-    "elevationM": 10946,
-    "durationSec": 174535.55859375,
-    "durationStr": "48h 28m",
-    "count": 12,
+    "distanceKm": 309.1,
+    "elevationM": 12194,
+    "durationSec": 189968.751953125,
+    "durationStr": "52h 46m",
+    "count": 13,
     "roadKm": 106.0,
-    "trailKm": 170.7,
+    "trailKm": 203.1,
     "monthName": "11月"
   },
   "runnerProfile": {
     "summary": {
-      "totalActivities": 679,
-      "totalDistanceKm": 9002.9,
-      "totalElevationM": 387039
+      "totalActivities": 680,
+      "totalDistanceKm": 9035.3,
+      "totalElevationM": 388287
     },
     "climbing": {
       "avgVam": 311,
@@ -86,13 +86,13 @@
     }
   },
   "aiReview": {
-    "title": "Hangzhou Running",
-    "dist": 9.99,
-    "stateDesc": "【状态充沛 (TSB +38.8)】处于超量恢复高峰期，神经与肌肉机能饱满。",
-    "decouplingDesc": "平均心率 129 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。",
-    "formDesc": "平均步频 180 spm (节奏紧凑高效) · 触地时间 267 ms (处于常规缓冲区间)",
-    "recoveryRec": "轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Hangzhou Running (9.99 km | 配速 5'55\" | 爬升 +13m)\n💓 *负荷与竞技状态*：\n• 平均心率：129 bpm\n• 战力诊断：【状态充沛 (TSB +38.8)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 80.7 | 短期疲劳 ATL 37.6\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：平均心率 129 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。\n• 下肢动力学：平均步频 180 spm (节奏紧凑高效) · 触地时间 267 ms (处于常规缓冲区间)\n\n💡 *明日指导*：\n• 轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "title": "Trail Running",
+    "dist": 32.34,
+    "stateDesc": "【状态充沛 (TSB +10.1)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
+    "formDesc": "平均步频 146 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)",
+    "recoveryRec": "大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。",
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Trail Running (32.34 km | 配速 7'57\" | 爬升 +1248m)\n💓 *负荷与竞技状态*：\n• 平均心率：141 bpm\n• 战力诊断：【状态充沛 (TSB +10.1)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 85.2 | 短期疲劳 ATL 66.1\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 146 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
-  "lastReviewedActivityId": 25210902275
+  "lastReviewedActivityId": 25231108654
 }
