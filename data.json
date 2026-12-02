@@ -1,8 +1,8 @@
 {
-  "updateAt": "2026-12-01 19:05",
-  "tsb": 19.1,
-  "ctl": 83.1,
-  "atl": 56.7,
+  "updateAt": "2026-12-03 01:43",
+  "tsb": 32.6,
+  "ctl": 79.2,
+  "atl": 41.6,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
@@ -23,17 +23,17 @@
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-11-30",
-    "sleepHours": 7.8,
-    "deepStr": "1h 35m",
-    "remStr": "1h 29m",
-    "lightStr": "4h 45m",
-    "bbChange": "+68",
-    "restingHR": 46,
+    "date": "2026-12-02",
+    "sleepHours": 0.0,
+    "deepStr": "0m",
+    "remStr": "0m",
+    "lightStr": "0m",
+    "bbChange": "+64",
+    "restingHR": 45,
     "avgSleepHR": 51,
-    "hrvLastNight": 61.0,
+    "hrvLastNight": 65.0,
     "hrvWeeklyAvg": 61,
-    "hrvStatus": "Balanced"
+    "hrvStatus": "Low"
   },
   "prescription": {
     "todayFocus": "今日建议以 Zone 2 有氧基础巩固为主 (6~8 km)，心率严格控制在 142 bpm 以下。",
@@ -88,11 +88,11 @@
   "aiReview": {
     "title": "Trail Running",
     "dist": 32.34,
-    "stateDesc": "【状态充沛 (TSB +19.1)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "stateDesc": "【状态充沛 (TSB +32.6)】处于超量恢复高峰期，神经与肌肉机能饱满。",
     "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
     "formDesc": "平均步频 146 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)",
     "recoveryRec": "大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Trail Running (32.34 km | 配速 7'57\" | 爬升 +1248m)\n💓 *负荷与竞技状态*：\n• 平均心率：141 bpm\n• 战力诊断：【状态充沛 (TSB +19.1)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 83.1 | 短期疲劳 ATL 56.7\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 146 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Trail Running (32.34 km | 配速 7'57\" | 爬升 +1248m)\n💓 *负荷与竞技状态*：\n• 平均心率：141 bpm\n• 战力诊断：【状态充沛 (TSB +32.6)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 79.2 | 短期疲劳 ATL 41.6\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 146 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
   "lastReviewedActivityId": 25231108654
 }
