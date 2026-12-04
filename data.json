@@ -1,5 +1,5 @@
 {
-  "updateAt": "2026-12-04 05:42",
+  "updateAt": "2026-12-04 19:10",
   "tsb": 37.6,
   "ctl": 77.3,
   "atl": 35.7,
@@ -23,16 +23,16 @@
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-03",
-    "sleepHours": 5.8,
-    "deepStr": "2h 7m",
-    "remStr": "57m",
-    "lightStr": "2h 41m",
-    "bbChange": "+61",
-    "restingHR": 45,
+    "date": "2026-12-04",
+    "sleepHours": 4.6,
+    "deepStr": "1h 36m",
+    "remStr": "1h 5m",
+    "lightStr": "1h 57m",
+    "bbChange": "+47",
+    "restingHR": 43,
     "avgSleepHR": 51,
-    "hrvLastNight": 60.0,
-    "hrvWeeklyAvg": 61,
+    "hrvLastNight": 74.0,
+    "hrvWeeklyAvg": 63,
     "hrvStatus": "Balanced"
   },
   "prescription": {
