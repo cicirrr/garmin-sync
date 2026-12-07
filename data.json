@@ -1,8 +1,8 @@
 {
-  "updateAt": "2026-12-06 11:23",
-  "tsb": -111.1,
-  "ctl": 109.4,
-  "atl": 191.3,
+  "updateAt": "2026-12-07 11:43",
+  "tsb": -81.9,
+  "ctl": 106.8,
+  "atl": 164.0,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
@@ -23,30 +23,30 @@
     "decoupling": 4.6
   },
   "recovery": {
-    "date": "2026-12-05",
-    "sleepHours": 0.0,
-    "deepStr": "0m",
-    "remStr": "0m",
-    "lightStr": "0m",
-    "bbChange": "+64",
-    "restingHR": 45,
+    "date": "2026-12-07",
+    "sleepHours": 5.4,
+    "deepStr": "1h 37m",
+    "remStr": "47m",
+    "lightStr": "2h 58m",
+    "bbChange": "+70",
+    "restingHR": 46,
     "avgSleepHR": 51,
-    "hrvLastNight": 65.0,
-    "hrvWeeklyAvg": 61,
-    "hrvStatus": "Low"
+    "hrvLastNight": 63.0,
+    "hrvWeeklyAvg": 63,
+    "hrvStatus": "Balanced"
   },
   "prescription": {
     "todayFocus": "今日建议以 Zone 2 有氧基础巩固为主 (6~8 km)，心率严格控制在 142 bpm 以下。",
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 146.0,
-    "elevationM": 8214,
-    "durationSec": 129722.8984375,
-    "durationStr": "36h 2m",
-    "count": 1,
+    "distanceKm": 0.0,
+    "elevationM": 0,
+    "durationSec": 0,
+    "durationStr": "0h 0m",
+    "count": 0,
     "roadKm": 0.0,
-    "trailKm": 146.0
+    "trailKm": 0.0
   },
   "monthStats": {
     "distanceKm": 146.0,
@@ -88,11 +88,11 @@
   "aiReview": {
     "title": "Chiang Dao Trail Running",
     "dist": 146.0,
-    "stateDesc": "【严重疲劳 (TSB -111.1)】疲劳过度透支，伤病风险陡增，务必降低强度或完全休息！",
+    "stateDesc": "【严重疲劳 (TSB -81.9)】疲劳过度透支，伤病风险陡增，务必降低强度或完全休息！",
     "decouplingDesc": "漂移率 4.6%，后半程抗疲劳表现良好，符合长距离耐力预期。",
     "formDesc": "平均步频 65 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)",
     "recoveryRec": "超长距离大消耗，后续 48 小时以拉伸、筋膜放松与充分睡眠为主，暂停强度课。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Chiang Dao Trail Running (146.0 km | 配速 5'43\" | 爬升 +8214m)\n💓 *负荷与竞技状态*：\n• 平均心率：118 bpm\n• 战力诊断：【严重疲劳 (TSB -111.1)】疲劳过度透支，伤病风险陡增，务必降低强度或完全休息！\n• 宏观体能：长期体能 CTL 109.4 | 短期疲劳 ATL 191.3\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率 4.6%，后半程抗疲劳表现良好，符合长距离耐力预期。\n• 下肢动力学：平均步频 65 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 超长距离大消耗，后续 48 小时以拉伸、筋膜放松与充分睡眠为主，暂停强度课。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Chiang Dao Trail Running (146.0 km | 配速 5'43\" | 爬升 +8214m)\n💓 *负荷与竞技状态*：\n• 平均心率：118 bpm\n• 战力诊断：【严重疲劳 (TSB -81.9)】疲劳过度透支，伤病风险陡增，务必降低强度或完全休息！\n• 宏观体能：长期体能 CTL 106.8 | 短期疲劳 ATL 164.0\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率 4.6%，后半程抗疲劳表现良好，符合长距离耐力预期。\n• 下肢动力学：平均步频 65 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 超长距离大消耗，后续 48 小时以拉伸、筋膜放松与充分睡眠为主，暂停强度课。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
   "lastReviewedActivityId": 25305422857
 }
