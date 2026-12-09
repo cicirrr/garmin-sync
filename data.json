@@ -1,8 +1,8 @@
 {
-  "updateAt": "2026-12-08 15:49",
-  "tsb": -57.2,
-  "ctl": 104.2,
-  "atl": 140.5,
+  "updateAt": "2026-12-09 14:58",
+  "tsb": -36.3,
+  "ctl": 101.8,
+  "atl": 120.5,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
@@ -23,16 +23,16 @@
     "decoupling": 4.6
   },
   "recovery": {
-    "date": "2026-12-07",
-    "sleepHours": 5.4,
-    "deepStr": "1h 37m",
-    "remStr": "47m",
-    "lightStr": "2h 58m",
-    "bbChange": "+70",
-    "restingHR": 46,
+    "date": "2026-12-09",
+    "sleepHours": 7.4,
+    "deepStr": "1h 38m",
+    "remStr": "2h 27m",
+    "lightStr": "3h 19m",
+    "bbChange": "+55",
+    "restingHR": 48,
     "avgSleepHR": 51,
-    "hrvLastNight": 63.0,
-    "hrvWeeklyAvg": 63,
+    "hrvLastNight": 62.0,
+    "hrvWeeklyAvg": 64,
     "hrvStatus": "Balanced"
   },
   "prescription": {
@@ -88,11 +88,11 @@
   "aiReview": {
     "title": "Chiang Dao Trail Running",
     "dist": 146.0,
-    "stateDesc": "【严重疲劳 (TSB -57.2)】疲劳过度透支，伤病风险陡增，务必降低强度或完全休息！",
+    "stateDesc": "【严重疲劳 (TSB -36.3)】疲劳过度透支，伤病风险陡增，务必降低强度或完全休息！",
     "decouplingDesc": "漂移率 4.6%，后半程抗疲劳表现良好，符合长距离耐力预期。",
     "formDesc": "平均步频 65 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)",
     "recoveryRec": "超长距离大消耗，后续 48 小时以拉伸、筋膜放松与充分睡眠为主，暂停强度课。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Chiang Dao Trail Running (146.0 km | 配速 5'43\" | 爬升 +8214m)\n💓 *负荷与竞技状态*：\n• 平均心率：118 bpm\n• 战力诊断：【严重疲劳 (TSB -57.2)】疲劳过度透支，伤病风险陡增，务必降低强度或完全休息！\n• 宏观体能：长期体能 CTL 104.2 | 短期疲劳 ATL 140.5\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率 4.6%，后半程抗疲劳表现良好，符合长距离耐力预期。\n• 下肢动力学：平均步频 65 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 超长距离大消耗，后续 48 小时以拉伸、筋膜放松与充分睡眠为主，暂停强度课。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Chiang Dao Trail Running (146.0 km | 配速 5'43\" | 爬升 +8214m)\n💓 *负荷与竞技状态*：\n• 平均心率：118 bpm\n• 战力诊断：【严重疲劳 (TSB -36.3)】疲劳过度透支，伤病风险陡增，务必降低强度或完全休息！\n• 宏观体能：长期体能 CTL 101.8 | 短期疲劳 ATL 120.5\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率 4.6%，后半程抗疲劳表现良好，符合长距离耐力预期。\n• 下肢动力学：平均步频 65 spm (步频稳沉) · 触地时间 306 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 超长距离大消耗，后续 48 小时以拉伸、筋膜放松与充分睡眠为主，暂停强度课。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
   "lastReviewedActivityId": 25305422857
 }
