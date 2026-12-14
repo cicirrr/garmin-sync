@@ -1,8 +1,8 @@
 {
-  "updateAt": "2026-12-13 17:44",
-  "tsb": 18.8,
-  "ctl": 92.5,
-  "atl": 65.5,
+  "updateAt": "2026-12-14 18:07",
+  "tsb": 27.0,
+  "ctl": 90.3,
+  "atl": 56.1,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
@@ -23,15 +23,15 @@
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-13",
-    "sleepHours": 7.6,
-    "deepStr": "2h 7m",
-    "remStr": "1h 12m",
-    "lightStr": "4h 18m",
-    "bbChange": "+56",
-    "restingHR": 45,
+    "date": "2026-12-14",
+    "sleepHours": 7.0,
+    "deepStr": "1h 33m",
+    "remStr": "1h 15m",
+    "lightStr": "4h 12m",
+    "bbChange": "+62",
+    "restingHR": 44,
     "avgSleepHR": 51,
-    "hrvLastNight": 63.0,
+    "hrvLastNight": 62.0,
     "hrvWeeklyAvg": 61,
     "hrvStatus": "Balanced"
   },
@@ -40,12 +40,12 @@
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 0.6,
+    "distanceKm": 0.0,
     "elevationM": 0,
-    "durationSec": 526.656005859375,
-    "durationStr": "8m",
-    "count": 1,
-    "roadKm": 0.6,
+    "durationSec": 0,
+    "durationStr": "0h 0m",
+    "count": 0,
+    "roadKm": 0.0,
     "trailKm": 0.0
   },
   "monthStats": {
@@ -88,11 +88,11 @@
   "aiReview": {
     "title": "Treadmill Running",
     "dist": 0.58,
-    "stateDesc": "【状态充沛 (TSB +18.8)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "stateDesc": "【状态充沛 (TSB +27.0)】处于超量恢复高峰期，神经与肌肉机能饱满。",
     "decouplingDesc": "平均心率 85 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。",
     "formDesc": "平均步频 56 spm (步频稳沉) · 触地时间 320 ms (偏长，注意送髋避免粘脚)",
     "recoveryRec": "轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Treadmill Running (0.58 km | 配速 15'04\" | 爬升 +0m)\n💓 *负荷与竞技状态*：\n• 平均心率：85 bpm\n• 战力诊断：【状态充沛 (TSB +18.8)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 92.5 | 短期疲劳 ATL 65.5\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：平均心率 85 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。\n• 下肢动力学：平均步频 56 spm (步频稳沉) · 触地时间 320 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Treadmill Running (0.58 km | 配速 15'04\" | 爬升 +0m)\n💓 *负荷与竞技状态*：\n• 平均心率：85 bpm\n• 战力诊断：【状态充沛 (TSB +27.0)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 90.3 | 短期疲劳 ATL 56.1\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：平均心率 85 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。\n• 下肢动力学：平均步频 56 spm (步频稳沉) · 触地时间 320 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
   "lastReviewedActivityId": 25378799479
 }
