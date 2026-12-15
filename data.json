@@ -1,38 +1,38 @@
 {
-  "updateAt": "2026-12-14 18:07",
-  "tsb": 27.0,
-  "ctl": 90.3,
-  "atl": 56.1,
+  "updateAt": "2026-12-16 00:09",
+  "tsb": 33.2,
+  "ctl": 87.6,
+  "atl": 48.5,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
-    "activityId": 25378799479,
-    "activityName": "Treadmill Running",
-    "title": "Treadmill Running",
-    "startTimeLocal": "2026-12-13 12:57:36",
-    "distanceKm": 0.58,
-    "elevationGain": 0,
-    "durationSec": 526.656005859375,
-    "avgPace": "15'04\"",
-    "avgHR": 85,
-    "cadence": 56,
-    "groundContactTime": 320,
+    "activityId": 25391224446,
+    "activityName": "Hangzhou Running",
+    "title": "Hangzhou Running",
+    "startTimeLocal": "2026-12-14 18:10:45",
+    "distanceKm": 12.1,
+    "elevationGain": 52,
+    "durationSec": 5025.4521484375,
+    "avgPace": "6'55\"",
+    "avgHR": 125,
+    "cadence": 168,
+    "groundContactTime": 286,
     "isTrail": false,
     "vam": 0,
     "isRun": true,
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-14",
-    "sleepHours": 7.0,
-    "deepStr": "1h 33m",
-    "remStr": "1h 15m",
-    "lightStr": "4h 12m",
-    "bbChange": "+62",
-    "restingHR": 44,
+    "date": "2026-12-15",
+    "sleepHours": 6.8,
+    "deepStr": "1h 47m",
+    "remStr": "40m",
+    "lightStr": "4h 23m",
+    "bbChange": "+60",
+    "restingHR": 48,
     "avgSleepHR": 51,
-    "hrvLastNight": 62.0,
-    "hrvWeeklyAvg": 61,
+    "hrvLastNight": 52.0,
+    "hrvWeeklyAvg": 60,
     "hrvStatus": "Balanced"
   },
   "prescription": {
@@ -40,29 +40,29 @@
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 0.0,
-    "elevationM": 0,
-    "durationSec": 0,
-    "durationStr": "0h 0m",
-    "count": 0,
-    "roadKm": 0.0,
+    "distanceKm": 12.1,
+    "elevationM": 52,
+    "durationSec": 5025.4521484375,
+    "durationStr": "1h 23m",
+    "count": 1,
+    "roadKm": 12.1,
     "trailKm": 0.0
   },
   "monthStats": {
-    "distanceKm": 146.6,
-    "elevationM": 8214,
-    "durationSec": 130249.55444335938,
-    "durationStr": "36h 10m",
-    "count": 2,
-    "roadKm": 0.6,
+    "distanceKm": 158.7,
+    "elevationM": 8266,
+    "durationSec": 135275.00659179688,
+    "durationStr": "37h 34m",
+    "count": 3,
+    "roadKm": 12.7,
     "trailKm": 146.0,
     "monthName": "12月"
   },
   "runnerProfile": {
     "summary": {
-      "totalActivities": 682,
-      "totalDistanceKm": 9181.9,
-      "totalElevationM": 396501
+      "totalActivities": 683,
+      "totalDistanceKm": 9194.0,
+      "totalElevationM": 396553
     },
     "climbing": {
       "avgVam": 310,
@@ -86,13 +86,13 @@
     }
   },
   "aiReview": {
-    "title": "Treadmill Running",
-    "dist": 0.58,
-    "stateDesc": "【状态充沛 (TSB +27.0)】处于超量恢复高峰期，神经与肌肉机能饱满。",
-    "decouplingDesc": "平均心率 85 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。",
-    "formDesc": "平均步频 56 spm (步频稳沉) · 触地时间 320 ms (偏长，注意送髋避免粘脚)",
-    "recoveryRec": "轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Treadmill Running (0.58 km | 配速 15'04\" | 爬升 +0m)\n💓 *负荷与竞技状态*：\n• 平均心率：85 bpm\n• 战力诊断：【状态充沛 (TSB +27.0)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 90.3 | 短期疲劳 ATL 56.1\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：平均心率 85 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。\n• 下肢动力学：平均步频 56 spm (步频稳沉) · 触地时间 320 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "title": "Hangzhou Running",
+    "dist": 12.1,
+    "stateDesc": "【状态充沛 (TSB +33.2)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
+    "formDesc": "平均步频 168 spm (步频稳沉) · 触地时间 286 ms (偏长，注意送髋避免粘脚)",
+    "recoveryRec": "明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。",
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Hangzhou Running (12.1 km | 配速 6'55\" | 爬升 +52m)\n💓 *负荷与竞技状态*：\n• 平均心率：125 bpm\n• 战力诊断：【状态充沛 (TSB +33.2)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 87.6 | 短期疲劳 ATL 48.5\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 168 spm (步频稳沉) · 触地时间 286 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
-  "lastReviewedActivityId": 25378799479
+  "lastReviewedActivityId": 25391224446
 }
