@@ -1,5 +1,5 @@
 {
-  "updateAt": "2026-12-16 00:09",
+  "updateAt": "2026-12-16 17:55",
   "tsb": 33.2,
   "ctl": 87.6,
   "atl": 48.5,
@@ -23,17 +23,17 @@
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-15",
-    "sleepHours": 6.8,
-    "deepStr": "1h 47m",
-    "remStr": "40m",
-    "lightStr": "4h 23m",
-    "bbChange": "+60",
+    "date": "2026-12-16",
+    "sleepHours": 6.9,
+    "deepStr": "1h 22m",
+    "remStr": "1h 13m",
+    "lightStr": "4h 19m",
+    "bbChange": "+53",
     "restingHR": 48,
     "avgSleepHR": 51,
-    "hrvLastNight": 52.0,
-    "hrvWeeklyAvg": 60,
-    "hrvStatus": "Balanced"
+    "hrvLastNight": 50.0,
+    "hrvWeeklyAvg": 58,
+    "hrvStatus": "Unbalanced"
   },
   "prescription": {
     "todayFocus": "今日建议以 Zone 2 有氧基础巩固为主 (6~8 km)，心率严格控制在 142 bpm 以下。",
