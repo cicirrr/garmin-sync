@@ -1,38 +1,38 @@
 {
-  "updateAt": "2026-12-16 17:55",
-  "tsb": 33.2,
-  "ctl": 87.6,
-  "atl": 48.5,
+  "updateAt": "2026-12-17 10:40",
+  "tsb": 36.3,
+  "ctl": 87.4,
+  "atl": 52.5,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
-    "activityId": 25391224446,
-    "activityName": "Hangzhou Running",
-    "title": "Hangzhou Running",
-    "startTimeLocal": "2026-12-14 18:10:45",
-    "distanceKm": 12.1,
-    "elevationGain": 52,
-    "durationSec": 5025.4521484375,
-    "avgPace": "6'55\"",
-    "avgHR": 125,
-    "cadence": 168,
-    "groundContactTime": 286,
+    "activityId": 25419289866,
+    "activityName": "Running",
+    "title": "Running",
+    "startTimeLocal": "2026-12-17 06:17:25",
+    "distanceKm": 10.15,
+    "elevationGain": 18,
+    "durationSec": 3684.195068359375,
+    "avgPace": "6'02\"",
+    "avgHR": 131,
+    "cadence": 178,
+    "groundContactTime": 268,
     "isTrail": false,
     "vam": 0,
     "isRun": true,
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-16",
-    "sleepHours": 6.9,
-    "deepStr": "1h 22m",
-    "remStr": "1h 13m",
-    "lightStr": "4h 19m",
-    "bbChange": "+53",
-    "restingHR": 48,
+    "date": "2026-12-17",
+    "sleepHours": 7.2,
+    "deepStr": "1h 29m",
+    "remStr": "1h 21m",
+    "lightStr": "4h 20m",
+    "bbChange": "+66",
+    "restingHR": 47,
     "avgSleepHR": 51,
-    "hrvLastNight": 50.0,
-    "hrvWeeklyAvg": 58,
+    "hrvLastNight": 55.0,
+    "hrvWeeklyAvg": 57,
     "hrvStatus": "Unbalanced"
   },
   "prescription": {
@@ -40,29 +40,29 @@
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 12.1,
-    "elevationM": 52,
-    "durationSec": 5025.4521484375,
-    "durationStr": "1h 23m",
-    "count": 1,
-    "roadKm": 12.1,
+    "distanceKm": 26.6,
+    "elevationM": 90,
+    "durationSec": 10634.292236328125,
+    "durationStr": "2h 57m",
+    "count": 3,
+    "roadKm": 26.6,
     "trailKm": 0.0
   },
   "monthStats": {
-    "distanceKm": 158.7,
-    "elevationM": 8266,
-    "durationSec": 135275.00659179688,
-    "durationStr": "37h 34m",
-    "count": 3,
-    "roadKm": 12.7,
+    "distanceKm": 173.2,
+    "elevationM": 8304,
+    "durationSec": 140883.8466796875,
+    "durationStr": "39h 8m",
+    "count": 5,
+    "roadKm": 27.2,
     "trailKm": 146.0,
     "monthName": "12月"
   },
   "runnerProfile": {
     "summary": {
-      "totalActivities": 683,
-      "totalDistanceKm": 9194.0,
-      "totalElevationM": 396553
+      "totalActivities": 685,
+      "totalDistanceKm": 9208.5,
+      "totalElevationM": 396591
     },
     "climbing": {
       "avgVam": 310,
@@ -86,13 +86,13 @@
     }
   },
   "aiReview": {
-    "title": "Hangzhou Running",
-    "dist": 12.1,
-    "stateDesc": "【状态充沛 (TSB +33.2)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "title": "Running",
+    "dist": 10.15,
+    "stateDesc": "【状态充沛 (TSB +36.3)】处于超量恢复高峰期，神经与肌肉机能饱满。",
     "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
-    "formDesc": "平均步频 168 spm (步频稳沉) · 触地时间 286 ms (偏长，注意送髋避免粘脚)",
+    "formDesc": "平均步频 178 spm (节奏紧凑高效) · 触地时间 268 ms (处于常规缓冲区间)",
     "recoveryRec": "明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Hangzhou Running (12.1 km | 配速 6'55\" | 爬升 +52m)\n💓 *负荷与竞技状态*：\n• 平均心率：125 bpm\n• 战力诊断：【状态充沛 (TSB +33.2)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 87.6 | 短期疲劳 ATL 48.5\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 168 spm (步频稳沉) · 触地时间 286 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Running (10.15 km | 配速 6'02\" | 爬升 +18m)\n💓 *负荷与竞技状态*：\n• 平均心率：131 bpm\n• 战力诊断：【状态充沛 (TSB +36.3)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 87.4 | 短期疲劳 ATL 52.5\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 178 spm (节奏紧凑高效) · 触地时间 268 ms (处于常规缓冲区间)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
-  "lastReviewedActivityId": 25391224446
+  "lastReviewedActivityId": 25419289866
 }
