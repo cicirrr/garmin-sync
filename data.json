@@ -1,8 +1,8 @@
 {
-  "updateAt": "2026-12-17 10:40",
-  "tsb": 36.3,
-  "ctl": 87.4,
-  "atl": 52.5,
+  "updateAt": "2026-12-18 09:38",
+  "tsb": 34.9,
+  "ctl": 85.3,
+  "atl": 45.0,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
@@ -23,16 +23,16 @@
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-17",
-    "sleepHours": 7.2,
-    "deepStr": "1h 29m",
-    "remStr": "1h 21m",
-    "lightStr": "4h 20m",
+    "date": "2026-12-18",
+    "sleepHours": 7.5,
+    "deepStr": "1h 47m",
+    "remStr": "1h 25m",
+    "lightStr": "4h 16m",
     "bbChange": "+66",
-    "restingHR": 47,
+    "restingHR": 46,
     "avgSleepHR": 51,
-    "hrvLastNight": 55.0,
-    "hrvWeeklyAvg": 57,
+    "hrvLastNight": 58.0,
+    "hrvWeeklyAvg": 56,
     "hrvStatus": "Unbalanced"
   },
   "prescription": {
@@ -88,11 +88,11 @@
   "aiReview": {
     "title": "Running",
     "dist": 10.15,
-    "stateDesc": "【状态充沛 (TSB +36.3)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "stateDesc": "【状态充沛 (TSB +34.9)】处于超量恢复高峰期，神经与肌肉机能饱满。",
     "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
     "formDesc": "平均步频 178 spm (节奏紧凑高效) · 触地时间 268 ms (处于常规缓冲区间)",
     "recoveryRec": "明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Running (10.15 km | 配速 6'02\" | 爬升 +18m)\n💓 *负荷与竞技状态*：\n• 平均心率：131 bpm\n• 战力诊断：【状态充沛 (TSB +36.3)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 87.4 | 短期疲劳 ATL 52.5\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 178 spm (节奏紧凑高效) · 触地时间 268 ms (处于常规缓冲区间)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Running (10.15 km | 配速 6'02\" | 爬升 +18m)\n💓 *负荷与竞技状态*：\n• 平均心率：131 bpm\n• 战力诊断：【状态充沛 (TSB +34.9)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 85.3 | 短期疲劳 ATL 45.0\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 178 spm (节奏紧凑高效) · 触地时间 268 ms (处于常规缓冲区间)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
   "lastReviewedActivityId": 25419289866
 }
