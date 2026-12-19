@@ -1,38 +1,38 @@
 {
-  "updateAt": "2026-12-18 09:38",
-  "tsb": 34.9,
-  "ctl": 85.3,
-  "atl": 45.0,
+  "updateAt": "2026-12-19 09:30",
+  "tsb": 40.3,
+  "ctl": 84.8,
+  "atl": 47.6,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
-    "activityId": 25419289866,
-    "activityName": "Running",
-    "title": "Running",
-    "startTimeLocal": "2026-12-17 06:17:25",
-    "distanceKm": 10.15,
-    "elevationGain": 18,
-    "durationSec": 3684.195068359375,
-    "avgPace": "6'02\"",
-    "avgHR": 131,
-    "cadence": 178,
-    "groundContactTime": 268,
+    "activityId": 25438297864,
+    "activityName": "Treadmill Running",
+    "title": "Treadmill Running",
+    "startTimeLocal": "2026-12-19 06:04:10",
+    "distanceKm": 10.01,
+    "elevationGain": 0,
+    "durationSec": 3886.02001953125,
+    "avgPace": "6'28\"",
+    "avgHR": 135,
+    "cadence": 176,
+    "groundContactTime": 288,
     "isTrail": false,
     "vam": 0,
     "isRun": true,
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-18",
-    "sleepHours": 7.5,
-    "deepStr": "1h 47m",
-    "remStr": "1h 25m",
-    "lightStr": "4h 16m",
-    "bbChange": "+66",
-    "restingHR": 46,
+    "date": "2026-12-19",
+    "sleepHours": 5.5,
+    "deepStr": "1h 49m",
+    "remStr": "47m",
+    "lightStr": "2h 56m",
+    "bbChange": "+50",
+    "restingHR": 48,
     "avgSleepHR": 51,
-    "hrvLastNight": 58.0,
-    "hrvWeeklyAvg": 56,
+    "hrvLastNight": 63.0,
+    "hrvWeeklyAvg": 57,
     "hrvStatus": "Unbalanced"
   },
   "prescription": {
@@ -40,28 +40,28 @@
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 26.6,
+    "distanceKm": 36.6,
     "elevationM": 90,
-    "durationSec": 10634.292236328125,
-    "durationStr": "2h 57m",
-    "count": 3,
-    "roadKm": 26.6,
+    "durationSec": 14520.312255859375,
+    "durationStr": "4h 2m",
+    "count": 4,
+    "roadKm": 36.6,
     "trailKm": 0.0
   },
   "monthStats": {
-    "distanceKm": 173.2,
+    "distanceKm": 183.2,
     "elevationM": 8304,
-    "durationSec": 140883.8466796875,
-    "durationStr": "39h 8m",
-    "count": 5,
-    "roadKm": 27.2,
+    "durationSec": 144769.86669921875,
+    "durationStr": "40h 12m",
+    "count": 6,
+    "roadKm": 37.2,
     "trailKm": 146.0,
     "monthName": "12月"
   },
   "runnerProfile": {
     "summary": {
-      "totalActivities": 685,
-      "totalDistanceKm": 9208.5,
+      "totalActivities": 686,
+      "totalDistanceKm": 9218.5,
       "totalElevationM": 396591
     },
     "climbing": {
@@ -86,13 +86,13 @@
     }
   },
   "aiReview": {
-    "title": "Running",
-    "dist": 10.15,
-    "stateDesc": "【状态充沛 (TSB +34.9)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "title": "Treadmill Running",
+    "dist": 10.01,
+    "stateDesc": "【状态充沛 (TSB +40.3)】处于超量恢复高峰期，神经与肌肉机能饱满。",
     "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
-    "formDesc": "平均步频 178 spm (节奏紧凑高效) · 触地时间 268 ms (处于常规缓冲区间)",
+    "formDesc": "平均步频 176 spm (节奏紧凑高效) · 触地时间 288 ms (偏长，注意送髋避免粘脚)",
     "recoveryRec": "明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Running (10.15 km | 配速 6'02\" | 爬升 +18m)\n💓 *负荷与竞技状态*：\n• 平均心率：131 bpm\n• 战力诊断：【状态充沛 (TSB +34.9)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 85.3 | 短期疲劳 ATL 45.0\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 178 spm (节奏紧凑高效) · 触地时间 268 ms (处于常规缓冲区间)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Treadmill Running (10.01 km | 配速 6'28\" | 爬升 +0m)\n💓 *负荷与竞技状态*：\n• 平均心率：135 bpm\n• 战力诊断：【状态充沛 (TSB +40.3)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 84.8 | 短期疲劳 ATL 47.6\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 176 spm (节奏紧凑高效) · 触地时间 288 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
-  "lastReviewedActivityId": 25419289866
+  "lastReviewedActivityId": 25438297864
 }
