@@ -1,5 +1,21 @@
 [
   {
+    "activityId": 25449687208,
+    "activityName": "Trail Running",
+    "title": "Trail Running",
+    "startTimeLocal": "2026-12-20 09:15:43",
+    "distanceKm": 22.16,
+    "elevationGain": 1294,
+    "durationSec": 22017.21484375,
+    "avgPace": "16'34\"",
+    "avgHR": 108,
+    "cadence": 73,
+    "groundContactTime": 300,
+    "isTrail": true,
+    "vam": 212,
+    "isRun": true
+  },
+  {
     "activityId": 25438297864,
     "activityName": "Treadmill Running",
     "title": "Treadmill Running",

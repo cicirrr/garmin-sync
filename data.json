@@ -1,38 +1,38 @@
 {
-  "updateAt": "2026-12-20 09:17",
-  "tsb": 37.2,
-  "ctl": 82.8,
-  "atl": 40.8,
+  "updateAt": "2026-12-21 09:28",
+  "tsb": 15.8,
+  "ctl": 85.9,
+  "atl": 61.9,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
-    "activityId": 25438297864,
-    "activityName": "Treadmill Running",
-    "title": "Treadmill Running",
-    "startTimeLocal": "2026-12-19 06:04:10",
-    "distanceKm": 10.01,
-    "elevationGain": 0,
-    "durationSec": 3886.02001953125,
-    "avgPace": "6'28\"",
-    "avgHR": 135,
-    "cadence": 176,
-    "groundContactTime": 288,
-    "isTrail": false,
-    "vam": 0,
+    "activityId": 25449687208,
+    "activityName": "Trail Running",
+    "title": "Trail Running",
+    "startTimeLocal": "2026-12-20 09:15:43",
+    "distanceKm": 22.16,
+    "elevationGain": 1294,
+    "durationSec": 22017.21484375,
+    "avgPace": "6'40\"",
+    "avgHR": 108,
+    "cadence": 73,
+    "groundContactTime": 300,
+    "isTrail": true,
+    "vam": 212,
     "isRun": true,
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-20",
-    "sleepHours": 7.1,
-    "deepStr": "1h 51m",
-    "remStr": "1h 36m",
-    "lightStr": "3h 38m",
-    "bbChange": "+61",
-    "restingHR": 47,
+    "date": "2026-12-21",
+    "sleepHours": 7.9,
+    "deepStr": "55m",
+    "remStr": "1h 24m",
+    "lightStr": "5h 34m",
+    "bbChange": "+56",
+    "restingHR": 50,
     "avgSleepHR": 51,
-    "hrvLastNight": 58.0,
-    "hrvWeeklyAvg": 57,
+    "hrvLastNight": 60.0,
+    "hrvWeeklyAvg": 56,
     "hrvStatus": "Unbalanced"
   },
   "prescription": {
@@ -40,29 +40,29 @@
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 36.6,
-    "elevationM": 90,
-    "durationSec": 14520.312255859375,
-    "durationStr": "4h 2m",
-    "count": 4,
-    "roadKm": 36.6,
+    "distanceKm": 0.0,
+    "elevationM": 0,
+    "durationSec": 0,
+    "durationStr": "0h 0m",
+    "count": 0,
+    "roadKm": 0.0,
     "trailKm": 0.0
   },
   "monthStats": {
-    "distanceKm": 183.2,
-    "elevationM": 8304,
-    "durationSec": 144769.86669921875,
-    "durationStr": "40h 12m",
-    "count": 6,
+    "distanceKm": 205.4,
+    "elevationM": 9598,
+    "durationSec": 166787.08154296875,
+    "durationStr": "46h 19m",
+    "count": 7,
     "roadKm": 37.2,
-    "trailKm": 146.0,
+    "trailKm": 168.2,
     "monthName": "12月"
   },
   "runnerProfile": {
     "summary": {
-      "totalActivities": 686,
-      "totalDistanceKm": 9218.5,
-      "totalElevationM": 396591
+      "totalActivities": 687,
+      "totalDistanceKm": 9240.7,
+      "totalElevationM": 397885
     },
     "climbing": {
       "avgVam": 310,
@@ -86,13 +86,13 @@
     }
   },
   "aiReview": {
-    "title": "Treadmill Running",
-    "dist": 10.01,
-    "stateDesc": "【状态充沛 (TSB +37.2)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "title": "Trail Running",
+    "dist": 22.16,
+    "stateDesc": "【状态充沛 (TSB +15.8)】处于超量恢复高峰期，神经与肌肉机能饱满。",
     "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
-    "formDesc": "平均步频 176 spm (节奏紧凑高效) · 触地时间 288 ms (偏长，注意送髋避免粘脚)",
-    "recoveryRec": "明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Treadmill Running (10.01 km | 配速 6'28\" | 爬升 +0m)\n💓 *负荷与竞技状态*：\n• 平均心率：135 bpm\n• 战力诊断：【状态充沛 (TSB +37.2)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 82.8 | 短期疲劳 ATL 40.8\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 176 spm (节奏紧凑高效) · 触地时间 288 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "formDesc": "平均步频 73 spm (步频稳沉) · 触地时间 300 ms (偏长，注意送髋避免粘脚)",
+    "recoveryRec": "大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。",
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Trail Running (22.16 km | 配速 6'40\" | 爬升 +1294m)\n💓 *负荷与竞技状态*：\n• 平均心率：108 bpm\n• 战力诊断：【状态充沛 (TSB +15.8)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 85.9 | 短期疲劳 ATL 61.9\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 73 spm (步频稳沉) · 触地时间 300 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
-  "lastReviewedActivityId": 25438297864
+  "lastReviewedActivityId": 25449687208
 }
