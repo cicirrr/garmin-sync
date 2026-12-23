@@ -1,67 +1,67 @@
 {
-  "updateAt": "2026-12-22 11:26",
-  "tsb": 24.0,
-  "ctl": 86.9,
-  "atl": 71.2,
+  "updateAt": "2026-12-23 10:44",
+  "tsb": 15.7,
+  "ctl": 85.4,
+  "atl": 64.4,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
-    "activityId": 25468278724,
-    "activityName": "Hangzhou Running",
-    "title": "Hangzhou Running",
-    "startTimeLocal": "2026-12-22 06:36:11",
-    "distanceKm": 19.58,
-    "elevationGain": 76,
-    "durationSec": 7526.72509765625,
-    "avgPace": "6'24\"",
-    "avgHR": 137,
-    "cadence": 168,
-    "groundContactTime": 277,
+    "activityId": 25478484844,
+    "activityName": "Treadmill Running",
+    "title": "Treadmill Running",
+    "startTimeLocal": "2026-12-23 06:56:57",
+    "distanceKm": 4.03,
+    "elevationGain": 0,
+    "durationSec": 1815.510009765625,
+    "avgPace": "7'30\"",
+    "avgHR": 123,
+    "cadence": 163,
+    "groundContactTime": 307,
     "isTrail": false,
     "vam": 0,
     "isRun": true,
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-22",
-    "sleepHours": 6.7,
-    "deepStr": "1h 23m",
-    "remStr": "1h 39m",
-    "lightStr": "3h 43m",
-    "bbChange": "+56",
-    "restingHR": 48,
+    "date": "2026-12-23",
+    "sleepHours": 7.1,
+    "deepStr": "1h 39m",
+    "remStr": "1h 14m",
+    "lightStr": "4h 11m",
+    "bbChange": "+64",
+    "restingHR": 47,
     "avgSleepHR": 51,
-    "hrvLastNight": 59.0,
-    "hrvWeeklyAvg": 58,
-    "hrvStatus": "Unbalanced"
+    "hrvLastNight": 61.0,
+    "hrvWeeklyAvg": 59,
+    "hrvStatus": "Balanced"
   },
   "prescription": {
     "todayFocus": "今日建议以 Zone 2 有氧基础巩固为主 (6~8 km)，心率严格控制在 142 bpm 以下。",
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 19.6,
+    "distanceKm": 23.6,
     "elevationM": 76,
-    "durationSec": 7526.72509765625,
-    "durationStr": "2h 5m",
-    "count": 1,
-    "roadKm": 19.6,
+    "durationSec": 9342.235107421875,
+    "durationStr": "2h 35m",
+    "count": 2,
+    "roadKm": 23.6,
     "trailKm": 0.0
   },
   "monthStats": {
-    "distanceKm": 225.0,
+    "distanceKm": 229.0,
     "elevationM": 9674,
-    "durationSec": 174313.806640625,
-    "durationStr": "48h 25m",
-    "count": 8,
-    "roadKm": 56.8,
+    "durationSec": 176129.31665039062,
+    "durationStr": "48h 55m",
+    "count": 9,
+    "roadKm": 60.8,
     "trailKm": 168.2,
     "monthName": "12月"
   },
   "runnerProfile": {
     "summary": {
-      "totalActivities": 688,
-      "totalDistanceKm": 9260.2,
+      "totalActivities": 689,
+      "totalDistanceKm": 9264.3,
       "totalElevationM": 397961
     },
     "climbing": {
@@ -86,13 +86,13 @@
     }
   },
   "aiReview": {
-    "title": "Hangzhou Running",
-    "dist": 19.58,
-    "stateDesc": "【状态充沛 (TSB +24.0)】处于超量恢复高峰期，神经与肌肉机能饱满。",
-    "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
-    "formDesc": "平均步频 168 spm (步频稳沉) · 触地时间 277 ms (处于常规缓冲区间)",
-    "recoveryRec": "明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Hangzhou Running (19.58 km | 配速 6'24\" | 爬升 +76m)\n💓 *负荷与竞技状态*：\n• 平均心率：137 bpm\n• 战力诊断：【状态充沛 (TSB +24.0)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 86.9 | 短期疲劳 ATL 71.2\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 168 spm (步频稳沉) · 触地时间 277 ms (处于常规缓冲区间)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "title": "Treadmill Running",
+    "dist": 4.03,
+    "stateDesc": "【状态充沛 (TSB +15.7)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "decouplingDesc": "平均心率 123 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。",
+    "formDesc": "平均步频 163 spm (步频稳沉) · 触地时间 307 ms (偏长，注意送髋避免粘脚)",
+    "recoveryRec": "轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。",
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Treadmill Running (4.03 km | 配速 7'30\" | 爬升 +0m)\n💓 *负荷与竞技状态*：\n• 平均心率：123 bpm\n• 战力诊断：【状态充沛 (TSB +15.7)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 85.4 | 短期疲劳 ATL 64.4\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：平均心率 123 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。\n• 下肢动力学：平均步频 163 spm (步频稳沉) · 触地时间 307 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
-  "lastReviewedActivityId": 25468278724
+  "lastReviewedActivityId": 25478484844
 }
