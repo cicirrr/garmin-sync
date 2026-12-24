@@ -1,8 +1,8 @@
 {
-  "updateAt": "2026-12-23 10:44",
-  "tsb": 15.7,
-  "ctl": 85.4,
-  "atl": 64.4,
+  "updateAt": "2026-12-24 10:52",
+  "tsb": 21.0,
+  "ctl": 83.4,
+  "atl": 55.2,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
@@ -23,16 +23,16 @@
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-23",
-    "sleepHours": 7.1,
-    "deepStr": "1h 39m",
-    "remStr": "1h 14m",
-    "lightStr": "4h 11m",
-    "bbChange": "+64",
-    "restingHR": 47,
+    "date": "2026-12-24",
+    "sleepHours": 6.9,
+    "deepStr": "2h 17m",
+    "remStr": "58m",
+    "lightStr": "3h 41m",
+    "bbChange": "+63",
+    "restingHR": 45,
     "avgSleepHR": 51,
-    "hrvLastNight": 61.0,
-    "hrvWeeklyAvg": 59,
+    "hrvLastNight": 58.0,
+    "hrvWeeklyAvg": 60,
     "hrvStatus": "Balanced"
   },
   "prescription": {
@@ -88,11 +88,11 @@
   "aiReview": {
     "title": "Treadmill Running",
     "dist": 4.03,
-    "stateDesc": "【状态充沛 (TSB +15.7)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "stateDesc": "【状态充沛 (TSB +21.0)】处于超量恢复高峰期，神经与肌肉机能饱满。",
     "decouplingDesc": "平均心率 123 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。",
     "formDesc": "平均步频 163 spm (步频稳沉) · 触地时间 307 ms (偏长，注意送髋避免粘脚)",
     "recoveryRec": "轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Treadmill Running (4.03 km | 配速 7'30\" | 爬升 +0m)\n💓 *负荷与竞技状态*：\n• 平均心率：123 bpm\n• 战力诊断：【状态充沛 (TSB +15.7)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 85.4 | 短期疲劳 ATL 64.4\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：平均心率 123 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。\n• 下肢动力学：平均步频 163 spm (步频稳沉) · 触地时间 307 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Treadmill Running (4.03 km | 配速 7'30\" | 爬升 +0m)\n💓 *负荷与竞技状态*：\n• 平均心率：123 bpm\n• 战力诊断：【状态充沛 (TSB +21.0)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 83.4 | 短期疲劳 ATL 55.2\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：平均心率 123 bpm 保持在低心率有氧区，去耦率 0.0%，节奏平稳，有效促进代谢与排酸恢复。\n• 下肢动力学：平均步频 163 spm (步频稳沉) · 触地时间 307 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 轻量排酸跑对神经系统负荷很小，结合充足睡眠，身体机能保持良好，明日可按计划正常推进。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
   "lastReviewedActivityId": 25478484844
 }
