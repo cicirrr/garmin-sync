@@ -1,5 +1,21 @@
 [
   {
+    "activityId": 25517476277,
+    "activityName": "Trail Running",
+    "title": "Trail Running",
+    "startTimeLocal": "2026-12-27 09:19:44",
+    "distanceKm": 13.86,
+    "elevationGain": 1666,
+    "durationSec": 18362.927734375,
+    "avgPace": "22'04\"",
+    "avgHR": 111,
+    "cadence": 63,
+    "groundContactTime": 337,
+    "isTrail": true,
+    "vam": 327,
+    "isRun": true
+  },
+  {
     "activityId": 25507161269,
     "activityName": "Running",
     "title": "Running",

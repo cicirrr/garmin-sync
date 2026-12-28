@@ -1,38 +1,38 @@
 {
-  "updateAt": "2026-12-27 09:46",
-  "tsb": 13.9,
-  "ctl": 82.9,
-  "atl": 60.9,
+  "updateAt": "2026-12-28 10:17",
+  "tsb": -1.1,
+  "ctl": 85.5,
+  "atl": 76.0,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
-    "activityId": 25507161269,
-    "activityName": "Running",
-    "title": "Running",
-    "startTimeLocal": "2026-12-26 13:22:29",
-    "distanceKm": 20.43,
-    "elevationGain": 520,
-    "durationSec": 9262.6982421875,
-    "avgPace": "7'33\"",
-    "avgHR": 136,
-    "cadence": 149,
-    "groundContactTime": 291,
-    "isTrail": false,
-    "vam": 202,
+    "activityId": 25517476277,
+    "activityName": "Trail Running",
+    "title": "Trail Running",
+    "startTimeLocal": "2026-12-27 09:19:44",
+    "distanceKm": 13.86,
+    "elevationGain": 1666,
+    "durationSec": 18362.927734375,
+    "avgPace": "15'14\"",
+    "avgHR": 111,
+    "cadence": 63,
+    "groundContactTime": 337,
+    "isTrail": true,
+    "vam": 327,
     "isRun": true,
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-27",
-    "sleepHours": 8.2,
-    "deepStr": "1h 28m",
-    "remStr": "1h 54m",
-    "lightStr": "4h 50m",
-    "bbChange": "+79",
-    "restingHR": 45,
+    "date": "2026-12-28",
+    "sleepHours": 7.8,
+    "deepStr": "2h 3m",
+    "remStr": "1h 5m",
+    "lightStr": "4h 39m",
+    "bbChange": "+68",
+    "restingHR": 43,
     "avgSleepHR": 51,
-    "hrvLastNight": 74.0,
-    "hrvWeeklyAvg": 61,
+    "hrvLastNight": 64.0,
+    "hrvWeeklyAvg": 62,
     "hrvStatus": "Balanced"
   },
   "prescription": {
@@ -40,29 +40,29 @@
     "drillTips": "检测到 HRV 状态为 Low，大跑量后建议多摄入电解质与优质蛋白，明日可做下肢被动拉伸与泡沫轴滚压。"
   },
   "weekStats": {
-    "distanceKm": 55.5,
-    "elevationM": 596,
-    "durationSec": 23667.647216796875,
-    "durationStr": "6h 34m",
-    "count": 4,
-    "roadKm": 55.5,
+    "distanceKm": 0.0,
+    "elevationM": 0,
+    "durationSec": 0,
+    "durationStr": "0h 0m",
+    "count": 0,
+    "roadKm": 0.0,
     "trailKm": 0.0
   },
   "monthStats": {
-    "distanceKm": 260.9,
-    "elevationM": 10194,
-    "durationSec": 190454.72875976562,
-    "durationStr": "52h 54m",
-    "count": 11,
+    "distanceKm": 274.8,
+    "elevationM": 11860,
+    "durationSec": 208817.65649414062,
+    "durationStr": "58h 0m",
+    "count": 12,
     "roadKm": 92.7,
-    "trailKm": 168.2,
+    "trailKm": 182.0,
     "monthName": "12月"
   },
   "runnerProfile": {
     "summary": {
-      "totalActivities": 691,
-      "totalDistanceKm": 9296.2,
-      "totalElevationM": 398481
+      "totalActivities": 692,
+      "totalDistanceKm": 9310.0,
+      "totalElevationM": 400147
     },
     "climbing": {
       "avgVam": 309,
@@ -86,13 +86,13 @@
     }
   },
   "aiReview": {
-    "title": "Running",
-    "dist": 20.43,
-    "stateDesc": "【状态充沛 (TSB +13.9)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "title": "Trail Running",
+    "dist": 13.86,
+    "stateDesc": "【负荷适中 (TSB -1.1)】体能 (CTL 85.5) 与近期训练负荷处于健康平衡期，适宜稳步推进。",
     "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
-    "formDesc": "平均步频 149 spm (步频稳沉) · 触地时间 291 ms (偏长，注意送髋避免粘脚)",
-    "recoveryRec": "大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Running (20.43 km | 配速 7'33\" | 爬升 +520m)\n💓 *负荷与竞技状态*：\n• 平均心率：136 bpm\n• 战力诊断：【状态充沛 (TSB +13.9)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 82.9 | 短期疲劳 ATL 60.9\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 149 spm (步频稳沉) · 触地时间 291 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 大容量长距离跑，今夜保证 8 小时优质睡眠，明日建议安排极低强度 Zone 1 排酸慢跑或交叉骑行。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "formDesc": "平均步频 63 spm (步频稳沉) · 触地时间 337 ms (偏长，注意送髋避免粘脚)",
+    "recoveryRec": "明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。",
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Trail Running (13.86 km | 配速 15'14\" | 爬升 +1666m)\n💓 *负荷与竞技状态*：\n• 平均心率：111 bpm\n• 战力诊断：【负荷适中 (TSB -1.1)】体能 (CTL 85.5) 与近期训练负荷处于健康平衡期，适宜稳步推进。\n• 宏观体能：长期体能 CTL 85.5 | 短期疲劳 ATL 76.0\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 63 spm (步频稳沉) · 触地时间 337 ms (偏长，注意送髋避免粘脚)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
-  "lastReviewedActivityId": 25507161269
+  "lastReviewedActivityId": 25517476277
 }
