@@ -1,5 +1,21 @@
 [
   {
+    "activityId": 25538663122,
+    "activityName": "Hangzhou Running",
+    "title": "Hangzhou Running",
+    "startTimeLocal": "2026-12-29 06:53:44",
+    "distanceKm": 19.55,
+    "elevationGain": 62,
+    "durationSec": 6905.36279296875,
+    "avgPace": "5'53\"",
+    "avgHR": 141,
+    "cadence": 169,
+    "groundContactTime": 263,
+    "isTrail": false,
+    "vam": 0,
+    "isRun": true
+  },
+  {
     "activityId": 25517476277,
     "activityName": "Trail Running",
     "title": "Trail Running",
