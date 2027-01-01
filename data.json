@@ -1,8 +1,8 @@
 {
-  "updateAt": "2026-12-31 10:55",
-  "tsb": 13.3,
-  "ctl": 82.3,
-  "atl": 60.9,
+  "updateAt": "2027-01-01 11:01",
+  "tsb": 21.4,
+  "ctl": 80.4,
+  "atl": 52.2,
   "tpConnected": false,
   "tpDataSource": "local_elevate",
   "activity": {
@@ -23,16 +23,16 @@
     "decoupling": 0.0
   },
   "recovery": {
-    "date": "2026-12-31",
-    "sleepHours": 7.1,
-    "deepStr": "2h 35m",
-    "remStr": "1h 39m",
-    "lightStr": "2h 52m",
-    "bbChange": "+67",
-    "restingHR": 45,
+    "date": "2027-01-01",
+    "sleepHours": 6.5,
+    "deepStr": "2h 6m",
+    "remStr": "59m",
+    "lightStr": "3h 25m",
+    "bbChange": "+63",
+    "restingHR": 44,
     "avgSleepHR": 51,
-    "hrvLastNight": 56.0,
-    "hrvWeeklyAvg": 61,
+    "hrvLastNight": 64.0,
+    "hrvWeeklyAvg": 62,
     "hrvStatus": "Balanced"
   },
   "prescription": {
@@ -49,14 +49,14 @@
     "trailKm": 0.0
   },
   "monthStats": {
-    "distanceKm": 294.3,
-    "elevationM": 11922,
-    "durationSec": 215723.01928710938,
-    "durationStr": "59h 55m",
-    "count": 13,
-    "roadKm": 112.3,
-    "trailKm": 182.0,
-    "monthName": "12月"
+    "distanceKm": 0.0,
+    "elevationM": 0,
+    "durationSec": 0,
+    "durationStr": "0h 0m",
+    "count": 0,
+    "roadKm": 0.0,
+    "trailKm": 0.0,
+    "monthName": "1月"
   },
   "runnerProfile": {
     "summary": {
@@ -88,11 +88,11 @@
   "aiReview": {
     "title": "Hangzhou Running",
     "dist": 19.55,
-    "stateDesc": "【状态充沛 (TSB +13.3)】处于超量恢复高峰期，神经与肌肉机能饱满。",
+    "stateDesc": "【状态充沛 (TSB +21.4)】处于超量恢复高峰期，神经与肌肉机能饱满。",
     "decouplingDesc": "漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！",
     "formDesc": "平均步频 169 spm (步频稳沉) · 触地时间 263 ms (处于常规缓冲区间)",
     "recoveryRec": "明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。",
-    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Hangzhou Running (19.55 km | 配速 5'53\" | 爬升 +62m)\n💓 *负荷与竞技状态*：\n• 平均心率：141 bpm\n• 战力诊断：【状态充沛 (TSB +13.3)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 82.3 | 短期疲劳 ATL 60.9\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 169 spm (步频稳沉) · 触地时间 263 ms (处于常规缓冲区间)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
+    "reportMarkdown": "🏃 *PaceCraft AI 教练 · 最新单场复盘*\n━━━━━━━━━━━━━━━━━━\n📍 *训练*：Hangzhou Running (19.55 km | 配速 5'53\" | 爬升 +62m)\n💓 *负荷与竞技状态*：\n• 平均心率：141 bpm\n• 战力诊断：【状态充沛 (TSB +21.4)】处于超量恢复高峰期，神经与肌肉机能饱满。\n• 宏观体能：长期体能 CTL 80.4 | 短期疲劳 ATL 52.2\n\n📊 *抗疲劳与力学诊断*：\n• 状态表现：漂移率仅 0.0%，长跑后程心率极其稳定，有氧耐力底盘深厚！\n• 下肢动力学：平均步频 169 spm (步频稳沉) · 触地时间 263 ms (处于常规缓冲区间)\n\n💡 *明日指导*：\n• 明日可根据晨脉安排常规 Zone 2 有氧维持，或进行核心力量强化。\n━━━━━━━━━━━━━━━━━━\n🤖 _由 PaceCraft 双引擎自动化生成_"
   },
   "lastReviewedActivityId": 25538663122
 }
